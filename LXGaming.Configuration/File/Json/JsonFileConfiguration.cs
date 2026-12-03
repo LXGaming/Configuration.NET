@@ -48,7 +48,7 @@ public class JsonFileConfiguration<T>(string path, JsonFileConfigurationOptions 
 
         var value = Value;
         if (value == null) {
-            throw new InvalidOperationException("Value is unavailable.");
+            throw new InvalidOperationException("Value is null.");
         }
 
         if (IsAtomic) {
